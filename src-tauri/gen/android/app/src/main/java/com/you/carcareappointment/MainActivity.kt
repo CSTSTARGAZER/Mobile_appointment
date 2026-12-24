@@ -1,4 +1,4 @@
-package com.you.android_basedmobilecarmaintenanceappointmentapp
+package com.you.carcareappointment
 
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge

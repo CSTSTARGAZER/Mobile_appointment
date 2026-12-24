@@ -1,6 +1,6 @@
 <template>
   <div>
-    <header class="bg-white px-4 pt-8 pb-4">
+    <header class="bg-white px-4 pt-[calc(2rem+env(safe-area-inset-top))] pb-4">
       <h1 class="text-xl font-bold text-gray-900">我的</h1>
       <div class="mt-4 flex items-center gap-3">
         <div

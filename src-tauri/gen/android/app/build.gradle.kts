@@ -30,10 +30,10 @@ android {
         }
     }
     compileSdk = 36
-    namespace = "com.you.android_basedmobilecarmaintenanceappointmentapp"
+    namespace = "com.you.carcareappointment"
     defaultConfig {
         manifestPlaceholders["usesCleartextTraffic"] = "false"
-        applicationId = "com.you.android_basedmobilecarmaintenanceappointmentapp"
+        applicationId = "com.you.carcareappointment"
         minSdk = 24
         targetSdk = 36
         versionCode = tauriProperties.getProperty("tauri.android.versionCode", "1").toInt()

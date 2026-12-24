@@ -3,7 +3,7 @@
   "productName": "android_basedmobilecarmaintenanceappointmentapp",
   "mainBinaryName": "android_basedmobilecarmaintenanceappointmentapp",
   "version": "0.1.0",
-  "identifier": "com.you.android_basedmobilecarmaintenanceappointmentapp",
+  "identifier": "com.you.carcareappointment",
   "build": {
     "beforeDevCommand": "pnpm dev",
     "devUrl": "http://localhost:1420",
@@ -13,7 +13,7 @@
   "app": {
     "windows": [
       {
-        "title": "android_basedmobilecarmaintenanceappointmentapp",
+        "title": "汽车保养预约",
         "width": 800,
         "height": 600
       }

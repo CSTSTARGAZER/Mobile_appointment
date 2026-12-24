@@ -13,6 +13,7 @@
           v-model="phone"
           type="tel"
           inputmode="numeric"
+          autocomplete="username"
           maxlength="11"
           placeholder="请输入 11 位手机号"
           class="w-full rounded-xl border border-gray-200 px-4 py-3 text-sm outline-none focus:border-blue-500"
@@ -24,6 +25,7 @@
           id="nickname"
           v-model="nickname"
           type="text"
+          autocomplete="nickname"
           maxlength="20"
           placeholder="不填将自动生成"
           class="w-full rounded-xl border border-gray-200 px-4 py-3 text-sm outline-none focus:border-blue-500"
@@ -35,6 +37,7 @@
           id="password"
           v-model="password"
           type="password"
+          autocomplete="new-password"
           placeholder="至少 6 位"
           class="w-full rounded-xl border border-gray-200 px-4 py-3 text-sm outline-none focus:border-blue-500"
         />
@@ -45,6 +48,7 @@
           id="confirm"
           v-model="confirmPassword"
           type="password"
+          autocomplete="new-password"
           placeholder="请再次输入密码"
           class="w-full rounded-xl border border-gray-200 px-4 py-3 text-sm outline-none focus:border-blue-500"
         />

@@ -1,6 +1,8 @@
 <template>
   <div>
-    <div class="bg-gradient-to-br from-blue-600 to-blue-500 px-5 pt-10 pb-16 text-white">
+    <div
+      class="bg-gradient-to-br from-blue-600 to-blue-500 px-5 pt-[calc(2.5rem+env(safe-area-inset-top))] pb-16 text-white"
+    >
       <p class="text-sm text-blue-100">你好，{{ auth.user?.nickname ?? '车主' }}</p>
       <h1 class="mt-1 text-2xl font-bold">今天也要好好养车</h1>
       <div class="mt-5 grid grid-cols-2 gap-3">

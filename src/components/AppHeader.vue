@@ -1,6 +1,6 @@
 <template>
   <header
-    class="sticky top-0 z-20 flex h-12 items-center border-b border-gray-100 bg-white px-2"
+    class="sticky top-0 z-20 flex min-h-12 items-center border-b border-gray-100 bg-white px-2 pt-[env(safe-area-inset-top)]"
   >
     <div class="flex h-9 w-9 items-center justify-center">
       <button

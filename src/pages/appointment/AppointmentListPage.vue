@@ -1,6 +1,8 @@
 <template>
   <div>
-    <header class="sticky top-0 z-20 bg-white px-4 pt-8 pb-3">
+    <header
+      class="sticky top-0 z-20 bg-white px-4 pt-[calc(2rem+env(safe-area-inset-top))] pb-3"
+    >
       <h1 class="text-xl font-bold text-gray-900">我的预约</h1>
       <div class="mt-3 flex gap-2 overflow-x-auto pb-1">
         <button

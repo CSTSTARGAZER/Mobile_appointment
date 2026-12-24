@@ -26,6 +26,7 @@
           v-model="phone"
           type="tel"
           inputmode="numeric"
+          autocomplete="username"
           maxlength="11"
           placeholder="请输入 11 位手机号"
           class="w-full rounded-xl border border-gray-200 px-4 py-3 text-sm outline-none focus:border-blue-500"
@@ -37,6 +38,7 @@
           id="password"
           v-model="password"
           type="password"
+          autocomplete="current-password"
           placeholder="请输入密码"
           class="w-full rounded-xl border border-gray-200 px-4 py-3 text-sm outline-none focus:border-blue-500"
         />
