@@ -37,6 +37,36 @@ const routes: RouteRecordRaw[] = [
     ],
   },
   {
+    path: '/booking',
+    name: 'booking',
+    component: () => import('@/pages/appointment/BookingPage.vue'),
+    meta: { requiresAuth: true },
+  },
+  {
+    path: '/appointments/:id',
+    name: 'appointment-detail',
+    component: () => import('@/pages/appointment/AppointmentDetailPage.vue'),
+    meta: { requiresAuth: true },
+  },
+  {
+    path: '/vehicles',
+    name: 'vehicles',
+    component: () => import('@/pages/vehicle/VehicleListPage.vue'),
+    meta: { requiresAuth: true },
+  },
+  {
+    path: '/vehicles/new',
+    name: 'vehicle-new',
+    component: () => import('@/pages/vehicle/VehicleEditPage.vue'),
+    meta: { requiresAuth: true },
+  },
+  {
+    path: '/vehicles/:id/edit',
+    name: 'vehicle-edit',
+    component: () => import('@/pages/vehicle/VehicleEditPage.vue'),
+    meta: { requiresAuth: true },
+  },
+  {
     path: '/stores',
     name: 'stores',
     component: () => import('@/pages/store/StoreListPage.vue'),

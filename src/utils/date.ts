@@ -37,6 +37,23 @@ export function formatDateLabel(value: string): string {
   return `${month}月${day}日 ${WEEKDAYS[date.getDay()]}`;
 }
 
+export interface DateOption {
+  value: string;
+  day: string;
+  date: string;
+}
+
+export function getNextDateOptions(days = 7): DateOption[] {
+  const weekdays = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
+  return Array.from({ length: days }, (_, index) => {
+    const value = dateStringFromToday(index);
+    const [year, month, day] = value.split('-').map(Number);
+    const date = new Date(year!, month! - 1, day!);
+    const dayLabel = index === 0 ? '今天' : index === 1 ? '明天' : weekdays[date.getDay()]!;
+    return { value, day: dayLabel, date: `${month}/${day}` };
+  });
+}
+
 export function formatBusinessHours(businessHours: string): string {
   return businessHours
     .split(',')
